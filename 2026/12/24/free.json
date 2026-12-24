@@ -1,0 +1,167 @@
+[
+  {
+    "song_id": "anokumene",
+    "title": {
+      "en": "Anökumene",
+      "ja": "Anökumene"
+    },
+    "artist": "Jun Kuroda",
+    "rank": 0,
+    "status": 0,
+    "bg": "4044169fb4bbf2cada1e877323c364a8"
+  },
+  {
+    "song_id": "lostcivilization",
+    "title": {
+      "en": "Lost Civilization",
+      "ja": "Lost Civilization"
+    },
+    "artist": "Laur vs CK",
+    "rank": 1,
+    "status": 0,
+    "bg": "6ff92eb04ddf2ab8acf4438e7432ca86"
+  },
+  {
+    "song_id": "redandblue",
+    "title": {
+      "en": "Red and Blue",
+      "ja": "Red and Blue"
+    },
+    "artist": "Silentroom",
+    "rank": 2,
+    "status": 0,
+    "bg": "5f6cf39124565938ef15e6dee0d00159"
+  },
+  {
+    "song_id": "nhelv",
+    "title": {
+      "en": "Nhelv",
+      "ja": "Nhelv"
+    },
+    "artist": "Silentroom",
+    "rank": 3,
+    "status": 0,
+    "bg": "0abd22842bc96c5d1fd8bc6f6ac3733c"
+  },
+  {
+    "song_id": "goodtek",
+    "title": {
+      "en": "GOODTEK (Arcaea Edit)",
+      "ja": "GOODTEK (Arcaea Edit)"
+    },
+    "artist": "EBIMAYO",
+    "rank": 4,
+    "status": 0,
+    "bg": "53cdda8e9649dbf0e4350796b2d26933"
+  },
+  {
+    "song_id": "ignotus",
+    "title": {
+      "en": "Ignotus",
+      "ja": "Ignotus"
+    },
+    "artist": "ak+q",
+    "rank": 5,
+    "status": 3,
+    "bg": "fd02f22a8419d6579ea5092317b59c20"
+  },
+  {
+    "song_id": "cyberneciacatharsis",
+    "title": {
+      "en": "Cybernecia Catharsis",
+      "ja": "Cybernecia Catharsis"
+    },
+    "artist": "Tanchiky",
+    "rank": 6,
+    "status": -1,
+    "bg": "f5aa8926bf86a13648660e94ae8c40c2"
+  },
+  {
+    "song_id": "kanagawa",
+    "title": {
+      "en": "Kanagawa Cyber Culvert",
+      "ja": "神奈川電脳暗渠"
+    },
+    "artist": "南ゆに",
+    "rank": 7,
+    "status": 2,
+    "bg": "dab6bc8d3b92230f2576f958409423f6"
+  },
+  {
+    "song_id": "innocence",
+    "title": {
+      "en": "Innocence",
+      "ja": "Innocence"
+    },
+    "artist": "Powerless feat. Sennzai",
+    "rank": 8,
+    "status": 2,
+    "bg": "e5f70075793565683399be1bba67eaac"
+  },
+  {
+    "song_id": "purgatorium",
+    "title": {
+      "en": "Purgatorium",
+      "ja": "Purgatorium"
+    },
+    "artist": "お月さま交響曲",
+    "rank": 9,
+    "status": 3,
+    "bg": "192b47ad584bd86dbb05d9f8af4d0ab4"
+  },
+  {
+    "song_id": "satisfaction",
+    "title": {
+      "en": "SATISFACTION",
+      "ja": "SATISFACTION"
+    },
+    "artist": "P*Light & DJ Noriken feat. KMNZ",
+    "rank": 10,
+    "status": 4,
+    "bg": "d41ef8aa79b0100fca3fb939d2c09f8d"
+  },
+  {
+    "song_id": "bookmaker",
+    "title": {
+      "en": "Bookmaker (2D Version)",
+      "ja": "Bookmaker (2D Version)"
+    },
+    "artist": "Kobaryo",
+    "rank": 11,
+    "status": -5,
+    "bg": "bde7940099408225f87069d662852fe1"
+  },
+  {
+    "song_id": "shadesoflight",
+    "title": {
+      "en": "Shades of Light in a Transcendent Realm",
+      "ja": "Shades of Light in a Transcendent Realm"
+    },
+    "artist": "ak+q",
+    "rank": 12,
+    "status": -1,
+    "bg": "9cd8b4bd0baf375023dbfdac461c613e"
+  },
+  {
+    "song_id": "qualia",
+    "title": {
+      "en": "qualia -ideaesthesia-",
+      "ja": "qualia -ideaesthesia-"
+    },
+    "artist": "nitro",
+    "rank": 13,
+    "status": 4,
+    "bg": "c65c1ad4bff244dd75559d5d66903044"
+  },
+  {
+    "song_id": "monochromeprincess",
+    "title": {
+      "en": "Monochrome Princess",
+      "ja": "Monochrome Princess"
+    },
+    "artist": "polysha",
+    "rank": 14,
+    "status": 2,
+    "bg": "510ab74e556b7d9dec4901e9bb6050c6"
+  }
+]
