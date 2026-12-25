@@ -1,0 +1,167 @@
+[
+  {
+    "song_id": "raiden",
+    "title": {
+      "en": "Rαiden",
+      "ja": "Rαiden"
+    },
+    "artist": "WHITEFISTS feat. 相宮零",
+    "rank": 0,
+    "status": 426,
+    "bg": "2982a04373d76d4108ccfe68de594ad4"
+  },
+  {
+    "song_id": "everything",
+    "title": {
+      "en": "Everything",
+      "ja": "Everything"
+    },
+    "artist": "Avans",
+    "rank": 1,
+    "status": 424,
+    "bg": "e54b8342f4db9dce56f6033125876d74"
+  },
+  {
+    "song_id": "capella",
+    "title": {
+      "en": "Capella",
+      "ja": "Capella"
+    },
+    "artist": "ARForest",
+    "rank": 2,
+    "status": 119,
+    "bg": "64eaa51c755d4a8fbdcfadf636c5e29d"
+  },
+  {
+    "song_id": "deinosphainein",
+    "title": {
+      "en": "DEINOS PHAINEIN",
+      "ja": "DEINOS PHAINEIN"
+    },
+    "artist": "Blacklolita vs Juggernaut.",
+    "rank": 3,
+    "status": -3,
+    "bg": "2709f530f7958a9fa1d57a0cd78edaf3"
+  },
+  {
+    "song_id": "testify",
+    "title": {
+      "en": "Testify",
+      "ja": "Testify"
+    },
+    "artist": "void (Mournfinale) feat. 星熊南巫",
+    "rank": 4,
+    "status": -3,
+    "bg": "e09bb69a6170c5ca9db96698c660bdfd"
+  },
+  {
+    "song_id": "rivenpilgrim",
+    "title": {
+      "en": "Riven Pilgrimage",
+      "ja": "Riven Pilgrimage"
+    },
+    "artist": "rejection & Supire feat. eili",
+    "rank": 5,
+    "status": 2,
+    "bg": "265ceca43f91b32e95f5fcbc9346d3f1"
+  },
+  {
+    "song_id": "dreadarea",
+    "title": {
+      "en": "DREAD AREA",
+      "ja": "DREAD AREA"
+    },
+    "artist": "Ashrount vs. 打打だいず",
+    "rank": 6,
+    "status": 2,
+    "bg": "a4690b1025d651ddd6872a3795ba3a6c"
+  },
+  {
+    "song_id": "extradimensional",
+    "title": {
+      "en": "Extradimensional Cosmic Phenomenon",
+      "ja": "多次元宇宙融合論"
+    },
+    "artist": "TAKIO feat. つぐ",
+    "rank": 7,
+    "status": 15,
+    "bg": "e6b43be51e7426243ae9c6e8be3c0aa4"
+  },
+  {
+    "song_id": "kyorenromance",
+    "title": {
+      "en": "KYOREN ROMANCE",
+      "ja": "狂恋ROMANCE"
+    },
+    "artist": "REDALiCE vs DJ Myosuke feat. DELUTAYA",
+    "rank": 8,
+    "status": 163,
+    "bg": "62ff04ade33380b8dadcb8d260412b65"
+  },
+  {
+    "song_id": "tempestissimo",
+    "title": {
+      "en": "Tempestissimo",
+      "ja": "Tempestissimo"
+    },
+    "artist": "t+pazolite",
+    "rank": 9,
+    "status": -7,
+    "bg": "f0b52c0d7fb5a5bfeabcac2f2e5fdae1"
+  },
+  {
+    "song_id": "cataclysmcry",
+    "title": {
+      "en": "Cataclysm Cry",
+      "ja": "Cataclysm Cry"
+    },
+    "artist": "Aid",
+    "rank": 10,
+    "status": -4,
+    "bg": "874d994c92c4c0cca5ab2fb75f40c6f2"
+  },
+  {
+    "song_id": "opspectheme",
+    "title": {
+      "en": "Operation Spectrum Battle Theme",
+      "ja": "Operation Spectrum Battle Theme"
+    },
+    "artist": "cybermiso, DOT96, tigerlily",
+    "rank": 11,
+    "status": 0,
+    "bg": "4972d4e08a341812d51f772cec246c05"
+  },
+  {
+    "song_id": "somniomancer",
+    "title": {
+      "en": "Somniomancer [null set]",
+      "ja": "Somniomancer [null set]"
+    },
+    "artist": "Crywolf",
+    "rank": 12,
+    "status": 3,
+    "bg": "ff18a5657b5c8f5d8b9e5a82336f502f"
+  },
+  {
+    "song_id": "grievouslady",
+    "title": {
+      "en": "Grievous Lady",
+      "ja": "Grievous Lady"
+    },
+    "artist": "Team Grimoire vs Laur",
+    "rank": 13,
+    "status": -10,
+    "bg": "822c507f7e686f63c36e352235d5f9a7"
+  },
+  {
+    "song_id": "trickmaster",
+    "title": {
+      "en": "Tr!cK Ma?tEr",
+      "ja": "Tr!cK Ma?tEr"
+    },
+    "artist": "Nothing But Requiem",
+    "rank": 14,
+    "status": 42,
+    "bg": "72c1b0d9ea0e407a03d2ae937ae6e76f"
+  }
+]
