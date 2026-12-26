@@ -1,0 +1,167 @@
+[
+  {
+    "song_id": "redandblue",
+    "title": {
+      "en": "Red and Blue",
+      "ja": "Red and Blue"
+    },
+    "artist": "Silentroom",
+    "rank": 0,
+    "status": 0,
+    "bg": "5f6cf39124565938ef15e6dee0d00159"
+  },
+  {
+    "song_id": "sayonarahatsukoi",
+    "title": {
+      "en": "Sayonara Hatsukoi",
+      "ja": "Sayonara Hatsukoi"
+    },
+    "artist": "REDSHiFT",
+    "rank": 1,
+    "status": 0,
+    "bg": "a02b4db53f8ba379dbd5198fb6d74e01"
+  },
+  {
+    "song_id": "snowwhite",
+    "title": {
+      "en": "Snow White",
+      "ja": "Snow White"
+    },
+    "artist": "Puru",
+    "rank": 2,
+    "status": 44,
+    "bg": "9f4270169952e35d5d87a22740ae72bf"
+  },
+  {
+    "song_id": "innocence",
+    "title": {
+      "en": "Innocence",
+      "ja": "Innocence"
+    },
+    "artist": "Powerless feat. Sennzai",
+    "rank": 3,
+    "status": -1,
+    "bg": "e5f70075793565683399be1bba67eaac"
+  },
+  {
+    "song_id": "riotsystem",
+    "title": {
+      "en": "Riot in the System",
+      "ja": "Riot in the System"
+    },
+    "artist": "Laur & Massive New Krew feat. 社築",
+    "rank": 4,
+    "status": -1,
+    "bg": "4405871309e075a01253530c3aca3f82"
+  },
+  {
+    "song_id": "lostcivilization",
+    "title": {
+      "en": "Lost Civilization",
+      "ja": "Lost Civilization"
+    },
+    "artist": "Laur vs CK",
+    "rank": 5,
+    "status": 1,
+    "bg": "6ff92eb04ddf2ab8acf4438e7432ca86"
+  },
+  {
+    "song_id": "anokumene",
+    "title": {
+      "en": "Anökumene",
+      "ja": "Anökumene"
+    },
+    "artist": "Jun Kuroda",
+    "rank": 6,
+    "status": -2,
+    "bg": "4044169fb4bbf2cada1e877323c364a8"
+  },
+  {
+    "song_id": "satisfaction",
+    "title": {
+      "en": "SATISFACTION",
+      "ja": "SATISFACTION"
+    },
+    "artist": "P*Light & DJ Noriken feat. KMNZ",
+    "rank": 7,
+    "status": -2,
+    "bg": "d41ef8aa79b0100fca3fb939d2c09f8d"
+  },
+  {
+    "song_id": "nhelv",
+    "title": {
+      "en": "Nhelv",
+      "ja": "Nhelv"
+    },
+    "artist": "Silentroom",
+    "rank": 8,
+    "status": -1,
+    "bg": "0abd22842bc96c5d1fd8bc6f6ac3733c"
+  },
+  {
+    "song_id": "cosmogyral",
+    "title": {
+      "en": "Cosmogyral",
+      "ja": "Cosmogyral"
+    },
+    "artist": "Darren + Altermis",
+    "rank": 9,
+    "status": 1,
+    "bg": "be65bbba1c982412f9d1521b191c6782"
+  },
+  {
+    "song_id": "goodtek",
+    "title": {
+      "en": "GOODTEK (Arcaea Edit)",
+      "ja": "GOODTEK (Arcaea Edit)"
+    },
+    "artist": "EBIMAYO",
+    "rank": 10,
+    "status": -2,
+    "bg": "53cdda8e9649dbf0e4350796b2d26933"
+  },
+  {
+    "song_id": "cyberneciacatharsis",
+    "title": {
+      "en": "Cybernecia Catharsis",
+      "ja": "Cybernecia Catharsis"
+    },
+    "artist": "Tanchiky",
+    "rank": 11,
+    "status": -2,
+    "bg": "f5aa8926bf86a13648660e94ae8c40c2"
+  },
+  {
+    "song_id": "tsukinimurakumo",
+    "title": {
+      "en": "Tsuki ni Murakumo, Hana ni Kaze",
+      "ja": "月に叢雲華に風"
+    },
+    "artist": "幽閉サテライト",
+    "rank": 12,
+    "status": 2,
+    "bg": "77b4c8ee4f4b5303c8baedef08ca6d8f"
+  },
+  {
+    "song_id": "xxium",
+    "title": {
+      "en": "Xxium and Purple haze",
+      "ja": "Xxium and Purple haze"
+    },
+    "artist": "D.watt",
+    "rank": 13,
+    "status": 7,
+    "bg": "22bca4a0e2f13c3a0104eb2e6bd3db27"
+  },
+  {
+    "song_id": "ignotus",
+    "title": {
+      "en": "Ignotus",
+      "ja": "Ignotus"
+    },
+    "artist": "ak+q",
+    "rank": 14,
+    "status": 1,
+    "bg": "fd02f22a8419d6579ea5092317b59c20"
+  }
+]
